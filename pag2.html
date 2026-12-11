@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctenos - Pintunal</title>
+  <!-- Iconos de Font Awesome -->
+  <link rel="stylesheet" href="https://cloudflare.com">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #fff;
+      border: 2px solid #222;
+    }
+
+    /* Encabezado */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      padding: 25px;
+      border-bottom: 2px solid #222;
+    }
+
+    .logo-circle {
+      width: 50px;
+      height: 50px;
+      border: 2px solid #222;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 3px;
+    }
+
+    /* Contenido Principal (2 Columnas) */
+    .main-content {
+      display: flex;
+      flex-wrap: wrap;
+      border-bottom: 2px solid #222;
+    }
+
+    .col-left, .col-right {
+      flex: 1;
+      min-width: 300px;
+      padding: 25px;
+    }
+
+    .col-left {
+      border-right: 2px solid #222;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+      text-decoration: underline;
+    }
+
+    /* Lista de contactos */
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 18px;
+    }
+
+    .icon-box {
+      width: 42px;
+      height: 42px;
+      border: 2px solid #222;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .contact-info strong {
+      display: block;
+      font-size: 1rem;
+    }
+
+    .contact-info span {
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    /* Columna derecha: Dirección y Mapa */
+    .address-text {
+      margin-bottom: 20px;
+      line-height: 1.5;
+      font-size: 0.95rem;
+    }
+
+    .map-container {
+      width: 100%;
+      height: 250px;
+      border: 2px solid #222;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Pie de página / Menú inferior */
+    footer {
+      padding: 20px 30px;
+    }
+
+    footer ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    footer ul li {
+      margin-bottom: 6px;
+    }
+
+    footer ul li a {
+      text-decoration: none;
+      color: #222;
+      font-weight: bold;
+    }
+
+    footer ul li a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsivo para celulares */
+    @media (max-width: 650px) {
+      .col-left {
+        border-right: none;
+        border-bottom: 2px solid #222;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Título superior -->
+    <header>
+      <div class="logo-circle">
+        <i class="fa-solid fa-paint-roller"></i>
+      </div>
+      <h1>CONTÁCTENOS</h1>
+    </header>
+
+    <!-- Sección de dos columnas -->
+    <main class="main-content">
+      
+      <!-- Columna Izquierda: Redes y Teléfonos -->
+      <section class="col-left">
+        <h2>Contáctanos en:</h2>
+
+        <div class="contact-item">
+          <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+          <div class="contact-info">
+            <strong>Teléfono</strong>
+            <span>0950732742</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+          <div class="contact-info">
+            <strong>WhatsApp</strong>
+            <span>+593 50732742</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-box"><i class="fa-brands fa-telegram"></i></div>
+          <div class="contact-info">
+            <strong>Telegram</strong>
+            <span>0950732742</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-box"><i class="fa-brands fa-facebook-messenger"></i></div>
+          <div class="contact-info">
+            <strong>Messenger</strong>
+            <span>Pintunal.oficial</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon-box"><i class="fa-regular fa-envelope"></i></div>
+          <div class="contact-info">
+            <strong>Correo</strong>
+            <span>Pintunal@gmail.com</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Columna Derecha: Dirección y Mapa -->
+      <section class="col-right">
+        <h2>Encuéntranos en:</h2>
+        <p class="address-text">
+          <strong>Dirección:</strong> Mercado Florida Norte local 375, yendo hacia el centro, primer local a la izquierda.
+        </p>
+
+        <div class="map-container">
+          <!-- Mapa centrado en Florida Norte, Guayaquil -->
+          <iframe 
+            src="https://google.com" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Menú inferior izquierdo -->
+    <footer>
+      <ul>
+        <li><a href="pag5.html">Home</a></li>
+        <li><a href="pag5.html">Galería</a></li>
+        <li><a href="pag3.html">Nosotros</a></li>
+        <li><a href="pag2.html">Contáctenos</a></li>
+        <li><a href="index.html">Servicios</a></li>
+      </ul>
+    </footer>
+  </div>
+
+</body>
+</html>
